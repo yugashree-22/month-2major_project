@@ -28,6 +28,7 @@ function Navbar({ isAuthenticated, onLogout }) {
       <div className="nav-links">
         <Link to="/" className="nav-link">Home</Link>
         <Link to="/about" className="nav-link">About</Link>
+        <Link to="/history" className="nav-link">History</Link>
         <Link to="/privacy-policy" className="nav-link">Privacy Policy</Link>
         <Link to="/contact" className="nav-link">Contact</Link>
         <Link to="/dashboard" className="nav-link">Check Sleep</Link>

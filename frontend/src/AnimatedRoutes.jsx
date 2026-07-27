@@ -17,6 +17,7 @@ import PositiveMindset from './components/PositiveMindset';
 import SleepFacts from './components/SleepFacts';
 import DailyHabits from './components/DailyHabits';
 import PredictionPage from './components/PredictionPage';
+import HistoryPage from './components/HistoryPage';
 import Login from './Login'; // If still needed for normal login
 
 import Contact from './components/Contact';
@@ -58,6 +59,7 @@ function AnimatedRoutes({ isAuthenticated, handleLogin, handleLogout }) {
         } />
         
         <Route path="/results" element={<PageTransition><ResultsPage /></PageTransition>} />
+        <Route path="/history" element={<PageTransition><HistoryPage /></PageTransition>} />
         
         {/* Recommendation Routes */}
         <Route path="/chatbot" element={<PageTransition><AIChatbot /></PageTransition>} />

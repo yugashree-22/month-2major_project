@@ -14,7 +14,9 @@ function PredictionPage() {
     sleep_interruptions: '',
     fruit_intake: '',
     junk_food: '',
-    age: ''
+    age: '',
+    bedtime: '',
+    wakeup_time: ''
   });
   const [loading, setLoading] = useState(false);
 
@@ -90,6 +92,16 @@ function PredictionPage() {
             </div>
 
             <div className="form-group">
+              <label>Bedtime</label>
+              <input type="time" name="bedtime" value={formData.bedtime} onChange={handleChange} className="form-control" required />
+            </div>
+
+            <div className="form-group">
+              <label>Wake-up Time</label>
+              <input type="time" name="wakeup_time" value={formData.wakeup_time} onChange={handleChange} className="form-control" required />
+            </div>
+
+            <div className="form-group">
               <label>Daily Exercise (mins)</label>
               <input type="number" name="exercise_duration" value={formData.exercise_duration} onChange={handleChange} className="form-control" placeholder="Example: 30 minutes" required />
             </div>
@@ -104,8 +116,8 @@ function PredictionPage() {
           <h3 style={{ color: 'var(--text-main)', borderBottom: '1px solid var(--glass-border)', paddingBottom: '10px', marginBottom: '20px' }}>Mental & Emotional State</h3>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '24px', marginBottom: '40px' }}>
             <div className="form-group">
-              <label>Daily Stress Level (0-10)</label>
-              <input type="number" name="stress_level" value={formData.stress_level} onChange={handleChange} className="form-control" placeholder="Example: 5" min="0" max="10" required />
+              <label>Daily Stress Level: {formData.stress_level || 5}</label>
+              <input type="range" name="stress_level" value={formData.stress_level || 5} onChange={handleChange} className="form-control" min="0" max="10" style={{ padding: '0', height: 'auto' }} required />
             </div>
 
             <div className="form-group">
